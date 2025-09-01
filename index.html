@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-gray-900">Meu Portfólio</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#sobre" class="hover:text-blue-500">Sobre Mim</a></li>
+        <li><a href="#formacao" class="hover:text-blue-500">Formação</a></li>
+        <li><a href="#portfolio" class="hover:text-blue-500">Portfólio</a></li>
+        <li><a href="#contato" class="hover:text-blue-500">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main class="pt-24 max-w-6xl mx-auto px-6">
+    <!-- Sobre Mim -->
+    <section id="sobre" class="py-16">
+      <h2 class="text-3xl font-bold mb-6">Sobre Mim</h2>
+      <p class="text-lg leading-relaxed text-gray-700">
+        Olá! Meu nome é Lilian Neves, atuo como professora de inglês há um ano e também estou cursando Engenharia de Software na Universidade Uninter. Sempre gostei muito de tecnologia. Ainda estou bem no início da minha jornada na área da tecnologia, ainda tenho muito o que aprender. Estou sempre buscando aprender novas habilidades e aprimorar meus conhecimentos para criar soluções inovadoras e eficientes. No meu tempo livre gosto de ler livros, assistir filmes, ouvir músicas, cantar, dançar e sair com meus amigos.
+      </p>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="py-16 bg-white rounded-2xl shadow-sm px-6">
+      <h2 class="text-3xl font-bold mb-6">Formação Educacional</h2>
+      <ul class="list-disc pl-6 space-y-2 text-lg text-gray-700">
+        <li>Ensino Médio Completo - Colégio Estadual Dom Luciano José Cabral Duarte (2016)</li>
+        <li>Graduanda em Engenharia de Software - Uninter (Em andamento)</li>
+        <li>Curso de informática avançada</li>
+        <li>Idiomas - Inglês intermediário B1</1i>
+      </ul>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="py-16">
+      <h2 class="text-3xl font-bold mb-6">Portfólio</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Projeto 1 -->
+        <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Trabalho de Banco de dados</h3>
+          <p class="text-gray-600">No link a seguir, contém um diagrama de modelagem sobre uma rede de hotéis, feito por mim para um trabalho da disciplina Banco de Dados.</p>
+          <a href="https://www.canva.com/design/DAGxrTZv66I/j8pR5mOYhmkiN6DhhK2meg/edit?utm_content=DAGxrTZv66I&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" class="text-blue-500 hover:underline">Ver trabalho</a>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-16 bg-white rounded-2xl shadow-sm px-6">
+      <h2 class="text-3xl font-bold mb-6">Contato</h2>
+      <form class="space-y-4 max-w-lg">
+        <input type="text" placeholder= Lilian Neves class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <input type="email" placeholder= lilianneves777@gmail.com class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <button class="bg-blue-500 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-600 transition">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 mt-12 text-gray-600">
+    © 2025 - Desenvolvido por Lilian Neves
+  </footer>
+</body>
+</html>
